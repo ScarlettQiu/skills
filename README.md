@@ -84,6 +84,22 @@ These skills help you write, refactor, and fix code.
   npx skills@latest add mattpocock/skills/git-guardrails-claude-code
   ```
 
+## Presentation & Data Storytelling
+
+These skills help you create on-brand slide decks and data-driven presentations.
+
+- **brand-slides** — Generate slide decks from a company brand guideline or VI document. Extracts colors, fonts, and layout rules from the brand doc, then produces Marp Markdown slides with matching CSS. Requires the brand document to be shared before proceeding.
+
+  ```
+  npx skills@latest add ScarlettQiu/skills/brand-slides
+  ```
+
+- **data-slides** — Generate analytics and data science presentation decks with on-brand charts. Runs a story interview (grill-me style) to determine narrative arc and chart types, produces a slide plan for approval, then outputs Marp Markdown slides with Python chart scripts. Requires a brand document and supports existing chart examples as style references.
+
+  ```
+  npx skills@latest add ScarlettQiu/skills/data-slides
+  ```
+
 ## Writing & Knowledge
 
 - **write-a-skill** — Create new skills with proper structure, progressive disclosure, and bundled resources.
